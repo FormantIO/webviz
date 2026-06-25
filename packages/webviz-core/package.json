@@ -30,7 +30,7 @@
     "moment-timezone": "0.5.23",
     "monaco-vim": "0.1.3",
     "natsort": "2.0.0",
-    "nearley": "2.15.1",
+    "nearley": "2.20.1",
     "panzoom": "8.4.0",
     "promise-queue": "2.2.5",
     "prop-types": "15.6.2",
