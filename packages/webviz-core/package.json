@@ -13,7 +13,7 @@
     "chartjs-plugin-datalabels": "0.4.0",
     "chartjs-plugin-zoom": "0.6.6",
     "classnames": "2.2.6",
-    "connected-react-router": "6.5.2",
+    "connected-react-router": "6.9.3",
     "history": "4.9.0",
     "hoist-non-react-statics": "3.0.1",
     "idb": "2.1.3",
